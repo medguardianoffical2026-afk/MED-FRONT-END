@@ -1,3 +1,5 @@
+import { API_BASE_URL } from '../api/authApi.js'
+
 export default function Auth() {
   return (
     <>
@@ -195,7 +197,7 @@ export default function Auth() {
             </p>
           </form>
           <p className="demo-note">
-            {"Connected to Med Guardian Spring Boot backend (http://localhost:8080)."}
+            {`Connected to Med Guardian Spring Boot backend (${API_BASE_URL}).`}
           </p>
         </div>
       </div>
